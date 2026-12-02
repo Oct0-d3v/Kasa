@@ -1,0 +1,41 @@
+.gallery {
+    width: 1140px;
+    height: 730px;
+    margin-inline: auto;
+    background-color: #F6F6F6;
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px 55px;
+    overflow-y: scroll;
+    padding: 50px;
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none; /* Chrome, Safari et Edge */
+    }
+
+    &_card {
+        position: relative;
+        width: 340px;
+        height: 340px;
+        border-radius: 10px;
+        overflow: hidden;
+
+        &_image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.75);
+        }
+
+        &_title {
+            position: absolute;
+            left: 20px;
+            bottom: 20px;
+            width: 300px;
+            margin: 0;
+            color: white;
+        }
+    }
+}
