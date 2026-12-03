@@ -1,0 +1,20 @@
+.tags {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+    &_tag {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 115px;
+        height: 25px;
+        background-color: #FF6060;
+        color: white;
+        border-radius: 10px;
+        font-family: "Montserrat";
+        font-weight: 500;
+        font-size: 14px;
+        padding: 0 15px 0 15px;
+    }
+}

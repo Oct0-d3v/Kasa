@@ -1,0 +1,45 @@
+.carrousel {
+    position: relative;
+    margin-inline: auto;
+    width: 1240px;
+    height: 415px;
+    border-radius: 25px;
+    overflow: hidden;
+
+    &_image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    &_btn-precedent {
+        width: 96px;
+        height: 120px;
+        position: absolute;
+        top: 148px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    &_btn-suivant {
+        width: 96px;
+        height: 120px;
+        position: absolute;
+        top: 148px;
+        right: 0;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    &_indicateur {
+        position: absolute;
+        bottom: 20px;
+        left: 50%;
+        font-family: "Montserrat";
+        font-weight: 500;
+        font-size: 18px;
+        color: white;
+    }
+}

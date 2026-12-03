@@ -1,0 +1,43 @@
+.logement {
+    width: 1240px;
+    margin-inline: auto;
+
+    &_title {
+        font-family: "Montserrat";
+        font-weight: 500;
+
+        &_titre {
+            font-weight: 500;
+            font-size: 36px;
+            color: #FF6060;
+            margin: 0;
+        }
+
+        &_localisation {
+            font-size: 18px;
+            color: black;
+            margin-bottom: 15px;
+            margin-top: 10px;
+        }
+    }
+
+    &_infos {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+        margin-top: 30px;
+    }
+
+    &_tagstar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+    }
+
+    &_collapses {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 75px;
+    }
+}
