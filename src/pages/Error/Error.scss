@@ -1,0 +1,31 @@
+.error {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &_title {
+        font-family: "Montserrat";
+        font-weight: 700;
+        font-size: 288px;
+        color: #FF6060;
+        margin: 0;
+        margin-bottom: 100px;
+    }
+
+    &_text {
+        font-family: "Montserrat";
+        font-weight: 500;
+        font-size: 36px;
+        color: #FF6060;
+        margin: 0;
+    }
+     &_link {
+        font-family: "Montserrat";
+        font-weight: 500;
+        font-size: 18px;
+        color: black;
+        text-decoration: underline;
+        margin-top: 150px;
+     }
+}
