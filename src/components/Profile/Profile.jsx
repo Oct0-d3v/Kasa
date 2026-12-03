@@ -1,8 +1,10 @@
+import './Profile.scss'
+
 function Profile({ logement }) {
   return (
-    <div>
-      <p>{logement.host.name}</p>
-      <img src={logement.host.picture} alt={logement.host.name} />
+    <div className="profile">
+      <p className="profile_name">{logement.host.name}</p>
+      <img src={logement.host.picture} alt={logement.host.name} className="profile_picture"/>
     </div>
   )
 }

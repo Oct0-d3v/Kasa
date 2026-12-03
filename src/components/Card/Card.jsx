@@ -1,15 +1,16 @@
 import { Link } from 'react-router-dom'
+import './Card.scss'
 
 function Card({ logements }) {
 
 
   return (
     <div className="gallery">
-      {logements.slice(0, 6).map((logement) => (
-        <Link to={`/fiche-logement/${logement.id}`} key={logement.id}>
-          <article className="card" >
-            <img src={logement.cover} alt={logement.title} />
-            <h3>{logement.title}</h3>
+      {logements.map((logement) => (
+        <Link to={`/fiche-logement/${logement.id}`} key={logement.id} className="gallery_card">
+          <article className="gallery_card">
+            <img src={logement.cover} alt={logement.title} className="gallery_card_image" />
+            <h3 className="gallery_card_title">{logement.title}</h3>
           </article>
         </Link>
       ))}   

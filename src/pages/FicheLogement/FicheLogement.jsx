@@ -4,6 +4,7 @@ import Tag from '../../components/Tag/Tag'
 import StarRating from '../../components/StarRating/StarRating'
 import Carrousel from '../../components/Carrousel/Carrousel'
 import Collapse from '../../components/Collapse/Collapse'
+import './FicheLogement.scss'
 
 function FicheLogement({ logements }) {
   const { id } = useParams()
@@ -16,25 +17,32 @@ function FicheLogement({ logements }) {
   const equipements = logement.equipments
 
   return (
-    <section>
+    <section className="logement">
       <Carrousel images={logement.pictures} />
-      <div className="infosLogement">
-        <h2>{logement.title}</h2>
-        <p>{logement.location}</p>
+      <div className="logement_infos">
+        <div className="logement_title">
+          <h2 className="logement_title_titre">{logement.title} </h2>
+          <p className="logement_title_localisation">{logement.location}</p>
+        </div>
+        <Profile logement={logement} />
       </div>
-      <Profile logement={logement} />
-      <Tag tags={logement.tags} />
-      <StarRating rating={logement.rating} />
-      <Collapse titre="Description">
-        {logement.description}
-      </Collapse>
-      <Collapse titre="Équipements">
-        <ul>
-          {equipements.map((equipement) => (
-            <li key={equipement}>{equipement}</li>
-          ))}
-        </ul>
-      </Collapse>
+      <div className="logement_tagstar">
+        <Tag tags={logement.tags} />
+        <StarRating rating={logement.rating} />
+      </div>  
+      <div className="logement_collapses">
+        <Collapse titre="Description">
+          {logement.description}
+        </Collapse>
+        <Collapse titre="Équipements">
+          <ul>
+            {equipements.map((equipement) => (
+              <li key={equipement}>{equipement}</li>
+            ))}
+          </ul>
+        </Collapse>
+      </div>
+      
     </section>
   )
 }

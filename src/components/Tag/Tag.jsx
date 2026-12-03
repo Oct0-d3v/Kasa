@@ -1,8 +1,10 @@
+import './Tag.scss'
+
 function Tag({ tags }) {
   return (
-    <div>
+    <div className="tags">
       {tags.map((tag) => (
-        <p key={tag}>{tag}</p>
+        <p className="tags_tag" key={tag}>{tag} </p>
       ))}
     </div>
   )

@@ -1,12 +1,13 @@
 import Banner from '../../components/Banner/Banner'
 import Collapse from '../../components/Collapse/Collapse'
 import imgsrc2 from '../../assets/ImgSrc2.png'
+import './About.scss'
 
 function About() {
   return (
   <div>
       <Banner image = {imgsrc2} />
-      <Collapse titre="Fiabilité">
+      <Collapse titre="Fiabilité" className="collapse">
         <p>Les annonces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées  par nos équipes.</p>
       </Collapse>
       <Collapse titre="Respect">

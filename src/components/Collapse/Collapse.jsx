@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Arrow from '../../assets/Arrow.png'
+import './Collapse.scss'
 
 function Collapse({ titre, children }) {
 
@@ -7,26 +8,31 @@ function Collapse({ titre, children }) {
 
   return (
     <div className="collapse">
-      {titre}
-      <button type="button" onClick={() => setIsOpen((prev) => !prev)}>
-        <img 
-        src={Arrow} 
-        alt={isOpen ? "Fermer" : "Ouvrir"} 
-        style={{
-              transition: "transform 0.25s ease",
-              transform: isOpen ? "rotate(180deg)" : "rotate(0deg)",
-            }}
-        />
-      </button>
+      <div className="collapse_header">
+        <span className="collapse_title">{titre}</span>
+        <button 
+          className="collapse_button"
+          type="button" 
+          onClick={() => setIsOpen((prev) => !prev)}>
+          <img 
+            className={`collapse_arrow ${isOpen ? "is-open" : ""}`}
+            src={Arrow} 
+            alt={isOpen ? "Fermer" : "Ouvrir"} 
+          />
+        </button>
+      </div>
 
-      {isOpen && <div style={{
-        overflow: "hidden",
-        display: "grid",
-        gridTemplateRows: isOpen ? "1fr" : "0fr",
-        transition: "grid-template-rows 0.25s ease",
+      {isOpen && (
+        <div className="collapse_content"
+        style={{
+          overflow: "hidden",
+          display: "grid",
+          gridTemplateRows: isOpen ? "1fr" : "0fr",
+          transition: "grid-template-rows 0.25s ease",
         }}>
         {children}
-      </div>}
+      </div>
+    )}
     </div>
   );
 }

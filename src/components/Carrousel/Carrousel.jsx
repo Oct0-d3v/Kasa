@@ -1,4 +1,7 @@
 import React, { useState } from 'react';
+import precedent from '../../assets/precedent.png'
+import suivant from '../../assets/suivant.png'
+import './Carrousel.scss'
 
 const Carrousel = ({ images }) => {
   const [imageActuelle, setImageActuelle] = useState(0);
@@ -21,15 +24,15 @@ const Carrousel = ({ images }) => {
 
   return (
     <div className="carrousel">
-      <button onClick={imagePrecedente} className="bouton-precedent">
-        &#10094;
+      <button onClick={imagePrecedente} className="carrousel_btn-precedent">
+        <img className="carrousel-precedent"  src={precedent} alt="precedent" />
       </button>
-      <img src={images[imageActuelle]} alt="Carrousel de photo du logement" className="carrousel-image" />
-      <button onClick={imageSuivante} className="bouton-suivant">
-        &#10095;
+      <img src={images[imageActuelle]} alt="Carrousel de photo du logement" className="carrousel_image" />
+      <button onClick={imageSuivante} className="carrousel_btn-suivant">
+        <img className="carrousel-suivant"  src={suivant} alt="suivant" />
       </button>
-      <div className="indicateur">
-        {imageActuelle + 1} / {images.length}
+      <div className="carrousel_indicateur">
+        {imageActuelle + 1}/{images.length}
       </div>
     </div>
   );

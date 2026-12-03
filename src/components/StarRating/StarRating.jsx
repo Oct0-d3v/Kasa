@@ -8,7 +8,7 @@ function Starrating({ rating }) {
       {Array.from({ length: 5 }, (_, index) => (
         <span
           key={index}
-          className={index < note ? 'star starFilled' : 'star'}
+          className={index < note ? "rating_star rating_starFilled" : "rating_star"}
         >
           ★
         </span>
