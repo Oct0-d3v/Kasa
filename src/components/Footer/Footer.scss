@@ -1,9 +1,8 @@
 .footer {
     margin-inline: auto;
-    width: 1240px;
+    max-width: 1440px;
     height: 209px;
     overflow: hidden;
-    margin-top: 50px;
 
     &_image {
         display: block;
@@ -13,3 +12,4 @@
         object-position: center;
     }
 }
+

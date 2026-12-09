@@ -1,5 +1,7 @@
 .collapse {
     font-family: "Montserrat";
+    margin-top: 20px;
+    margin-bottom: 20px;
 
     &_header {
         display: flex;
@@ -14,7 +16,7 @@
 
     &_title {
         font-weight: 700;
-        font-size: 24px;
+        font-size: clamp(13px, 3vw, 24px);
     }
 
     &_button {
@@ -38,11 +40,55 @@
     }
 
     &_content {
-        padding: 10px;
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.3s ease;
+        padding: 0;
         color: black;
         background-color: #f6f6f6;
-        font-weight: 400;
         font-size: 18px;
+        line-height: 1.5;
         border-radius: 0 0 5px 5px;
+        visibility: hidden;
+
+        p {
+            margin: 0;
+        }
+
+        &.is-open {
+            grid-template-rows: 1fr;
+            visibility: visible;
+            padding: 20px 25px;
+        }
     }
+
+    &_inner {
+        min-height: 0;
+        overflow: hidden;
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+    }
+}
+
+@media (max-width: 600px) {
+  .collapse {
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    &_header {
+        height: 30px;
+    }
+
+    &_content {
+        font-size: 12px;
+
+        &.is-open{
+            padding: 10px 15px;
+        }
+    }
+  }
 }

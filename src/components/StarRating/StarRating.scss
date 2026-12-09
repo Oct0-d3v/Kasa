@@ -4,7 +4,7 @@
 
     &_star {
         color: #E3E3E3;
-        font-size: 25px;
+        font-size: clamp(18px, 4vw, 25px);
         font-weight: 900;
     }
 

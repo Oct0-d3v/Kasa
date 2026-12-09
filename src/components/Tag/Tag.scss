@@ -1,20 +1,35 @@
 .tags {
     display: flex;
+    flex-wrap: wrap;
     flex-direction: row;
     gap: 10px;
+    margin-bottom: 15px;
 
     &_tag {
         display: flex;
         justify-content: center;
         align-items: center;
-        min-width: 115px;
+        min-width: 84px;
         height: 25px;
         background-color: #FF6060;
         color: white;
         border-radius: 10px;
         font-family: "Montserrat";
         font-weight: 500;
-        font-size: 14px;
+        font-size: clamp(10px, 3vw, 14px);
         padding: 0 15px 0 15px;
+        margin: 0;
     }
+}
+
+@media (max-width: 375px) {
+  .tags {
+    
+    
+    &_tag {
+        height: 18px;
+        text-wrap: nowrap;
+        border-radius: 5px;
+    }
+  }
 }

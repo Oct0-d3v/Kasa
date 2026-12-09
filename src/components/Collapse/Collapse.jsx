@@ -21,18 +21,9 @@ function Collapse({ titre, children }) {
           />
         </button>
       </div>
-
-      {isOpen && (
-        <div className="collapse_content"
-        style={{
-          overflow: "hidden",
-          display: "grid",
-          gridTemplateRows: isOpen ? "1fr" : "0fr",
-          transition: "grid-template-rows 0.25s ease",
-        }}>
-        {children}
+      <div className={`collapse_content ${isOpen ? "is-open" : ""}`}>
+        <div className="collapse_inner">{children}</div>
       </div>
-    )}
     </div>
   );
 }

@@ -5,9 +5,9 @@ import './About.scss'
 
 function About() {
   return (
-  <div>
+  <div className="about">
       <Banner image = {imgsrc2} />
-      <Collapse titre="Fiabilité" className="collapse">
+      <Collapse titre="Fiabilité">
         <p>Les annonces postées sur Kasa garantissent une fiabilité totale. Les photos sont conformes aux logements, et toutes les informations sont régulièrement vérifiées  par nos équipes.</p>
       </Collapse>
       <Collapse titre="Respect">

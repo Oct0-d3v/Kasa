@@ -1,15 +1,17 @@
 .gallery {
-    width: 1140px;
+    max-width: 1140px;
+    width: 80%;
     height: 730px;
     margin-inline: auto;
     background-color: #F6F6F6;
     border-radius: 25px;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 50px 55px;
+    gap: 50px 50px;
     overflow-y: scroll;
     padding: 50px;
     scrollbar-width: none;
+    margin-bottom: 50px;
 
     &::-webkit-scrollbar {
         display: none; /* Chrome, Safari et Edge */
@@ -17,8 +19,10 @@
 
     &_card {
         position: relative;
-        width: 340px;
-        height: 340px;
+        width: 100%;
+        aspect-ratio: 1/1;
+        height: auto;
+        max-height: 340px;
         border-radius: 10px;
         overflow: hidden;
 
@@ -33,9 +37,35 @@
             position: absolute;
             left: 20px;
             bottom: 20px;
-            width: 300px;
+            max-width: 320px;
+            height: auto;
+            padding-right: 20px;
             margin: 0;
             color: white;
         }
     }
+}
+
+@media (max-width: 600px) {
+  .gallery {
+    gap: 25px 25px;
+    padding: 0;
+    background-color: white;
+    border-radius: 10px;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 375px) {
+  .gallery {
+    gap: 20px ;
+    grid-template-columns: 1fr;
+    width: 90%;
+    margin-bottom: 20px;
+
+    &_card {
+        max-width: 335px;
+        max-height: 255px;
+    }
+  }
 }

@@ -6,7 +6,7 @@ function Tag({ tags }) {
       {tags.map((tag) => (
         <p className="tags_tag" key={tag}>{tag} </p>
       ))}
-    </div>
+   </div>
   )
 }
 

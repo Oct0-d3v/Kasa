@@ -19,17 +19,19 @@ function FicheLogement({ logements }) {
   return (
     <section className="logement">
       <Carrousel images={logement.pictures} />
-      <div className="logement_infos">
-        <div className="logement_title">
-          <h2 className="logement_title_titre">{logement.title} </h2>
-          <p className="logement_title_localisation">{logement.location}</p>
+      <section className="logement_detail">
+        <div className="logement_infos">
+          <div className="logement_title">
+            <h2 className="logement_title_titre">{logement.title} </h2>
+            <p className="logement_title_localisation">{logement.location}</p>
+          </div>
+          <Profile logement={logement} />
         </div>
-        <Profile logement={logement} />
-      </div>
-      <div className="logement_tagstar">
-        <Tag tags={logement.tags} />
-        <StarRating rating={logement.rating} />
-      </div>  
+        <div className="logement_tagstar">
+          <Tag tags={logement.tags} />
+          <StarRating rating={logement.rating} />
+        </div> 
+      </section>
       <div className="logement_collapses">
         <Collapse titre="Description">
           {logement.description}
