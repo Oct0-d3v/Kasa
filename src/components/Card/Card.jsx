@@ -7,7 +7,7 @@ function Card({ logements }) {
   return (
     <div className="gallery">
       {logements.map((logement) => (
-        <Link to={`/fiche-logement/${logement.id}`} key={logement.id} className="gallery_card">
+        <Link to={`/fiche-logement/${logement.id}`} key={logement.id} >
           <article className="gallery_card">
             <img src={logement.cover} alt={logement.title} className="gallery_card_image" />
             <h3 className="gallery_card_title">{logement.title}</h3>
